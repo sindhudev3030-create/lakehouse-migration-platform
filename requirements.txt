@@ -1,0 +1,58 @@
+## Core Data Processing
+pyspark==3.4.1
+pandas==2.0.3
+numpy==1.24.3
+pyarrow==12.0.1
+
+## Snowflake & Databricks
+snowflake-connector-python==3.2.0
+snowflake-sqlalchemy==1.5.0
+databricks-sql-connector==2.5.1
+databricks-sdk==0.20.0
+
+## Orchestration
+apache-airflow==2.7.0
+apache-airflow-providers-snowflake==4.1.0
+apache-airflow-providers-databricks==5.1.0
+
+## ETL & Transformation
+dbt-snowflake==1.7.0
+dbt-databricks==1.7.0
+sqlalchemy==2.0.21
+
+## Data Quality & Governance
+great-expectations==0.18.11
+soda-spark==3.0.47
+faker==19.3.0
+cryptography==41.0.3
+
+## Monitoring & Logging
+python-logging-loki==0.3.2
+prometheus-client==0.18.0
+structlog==23.2.0
+
+## Configuration
+pyyaml==6.0.1
+python-dotenv==1.0.0
+pydantic==2.3.0
+
+## Testing
+pytest==7.4.2
+pytest-cov==4.1.0
+pytest-mock==3.11.1
+testcontainers==3.7.0
+
+## AWS
+boto3==1.28.61
+botocore==1.31.61
+
+## Azure
+azure-storage-blob==12.17.0
+azure-identity==1.14.0
+adlfs==2023.10.0
+
+## Utilities
+requests==2.31.0
+tenacity==8.2.3
+click==8.1.7
+tqdm==4.66.1
